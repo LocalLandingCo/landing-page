@@ -263,7 +263,7 @@ h3{font-size:1.3rem;line-height:1.2;letter-spacing:-.012em}
 .frame .grid{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:.3rem}
 .frame .grid i{transition:transform .7s var(--ease);transition-delay:calc(var(--k)*50ms)}
 .frame .list{flex:1;display:flex;flex-direction:column;gap:.4rem;margin-top:.3rem}
-.frame .list i{height:16%;background:transparent;border:1px dashed var(--line-2);transition:transform .7s var(--ease);transition-delay:calc(var(--k)*50ms)}
+.frame .list i{height:16%;transition:transform .7s var(--ease);transition-delay:calc(var(--k)*50ms)}
 @media(hover:hover){.job:hover .frame{transform:translateY(-8px)}.job:hover .frame .grid i,.job:hover .frame .list i{transform:translateY(-5px)}}
 .job-body{padding:1.5rem 1.6rem 1.7rem;display:flex;flex-direction:column;gap:.6rem;border-top:1px solid var(--line)}
 .job-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
@@ -273,6 +273,7 @@ h3{font-size:1.3rem;line-height:1.2;letter-spacing:-.012em}
 .status.now{color:var(--fg);border-color:rgba(var(--lamp-a),.5)}
 .status.now::before{border:0;background:var(--lamp);box-shadow:0 0 8px var(--lamp)}
 .job .desc{color:var(--fg-2);font-size:.98rem}
+.job .visit{align-self:flex-start;padding:.35rem 0;color:var(--fg);font-size:.98rem;font-weight:600;text-decoration:underline;text-decoration-color:var(--lamp);text-underline-offset:.3em}
 
 /* statement: lights up word by word as it is read */
 .statement p{font:600 clamp(1.8rem,4.6vw,3.4rem)/1.12 var(--display);letter-spacing:-.025em;max-width:22ch;text-wrap:balance}
@@ -599,9 +600,10 @@ footer .brand{font-size:1rem;color:var(--fg)}
       <article class="job glowb" data-r data-lamp>
         <div class="shot" aria-hidden="true"><div class="frame"><i class="t1"></i><i class="t2"></i><i class="cta"></i><div class="list"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i></div></div></div>
         <div class="job-body">
-          <div class="job-top"><h3>Vaibhavi Hyundai</h3><span class="status">In build</span></div>
+          <div class="job-top"><h3>Vaibhavi Automotive</h3><span class="status now">Live</span></div>
           <p class="label">Multi-brand car service · Phaltan</p>
-          <p class="desc">A car garage that services multiple brands. Its website is being built now.</p>
+          <p class="desc">A car garage that services multiple brands. Its website lists its services, from oil change to denting and painting, and takes quote and booking requests on WhatsApp.</p>
+          <a class="visit" href="https://vaibhaviautomotive.in/" target="_blank" rel="noopener">Visit vaibhaviautomotive.in</a>
         </div>
       </article>
     </div>
