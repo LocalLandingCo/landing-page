@@ -187,7 +187,7 @@ text: {
 "Live in 10 days": { hi: "10 दिन में लाइव", mr: "10 दिवसांत लाइव्ह" },
 "After launch: yearly": { hi: "लॉन्च के बाद: सालाना", mr: "लाँचनंतर: वार्षिक" },
 "per year": { hi: "प्रति वर्ष", mr: "प्रति वर्ष" },
-"Future updates and continued support for your website.": { hi: "आपकी वेबसाइट के आगे के अपडेट और लगातार सपोर्ट।", mr: "तुमच्या वेबसाइटचे पुढील अपडेट आणि सततचा सपोर्ट." },
+"Updates, support and maintenance for your website and Google Business Profile. Domain renewal is not included.": { hi: "आपकी वेबसाइट और Google Business Profile के अपडेट, सपोर्ट और देखभाल। डोमेन रिन्यूअल इसमें शामिल नहीं है।", mr: "तुमच्या वेबसाइटचे आणि Google Business Profile चे अपडेट, सपोर्ट आणि देखभाल. डोमेन नूतनीकरण यात समाविष्ट नाही." },
 "After launch: as needed": { hi: "लॉन्च के बाद: ज़रूरत के अनुसार", mr: "लाँचनंतर: गरजेनुसार" },
 "per request": { hi: "प्रति बदलाव", mr: "प्रति बदल" },
 "No yearly plan. Pay only when you need a change made or an issue fixed.": { hi: "सालाना प्लान नहीं। जब कोई बदलाव कराना हो या समस्या ठीक करानी हो, तभी पैसे दें।", mr: "वार्षिक प्लॅन नाही. एखादा बदल करायचा असेल किंवा अडचण सोडवायची असेल, तेव्हाच पैसे द्या." },
